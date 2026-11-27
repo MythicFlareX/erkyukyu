@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "apexcombat-ai",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "A modular Minecraft combat assistant.",
+  "authors": [
+    "MythicFlareX"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.apexcombat.ai.ApexCombatAI"
+    ]
+  }
+}
